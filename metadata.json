@@ -1,0 +1,8 @@
+{
+  "name": "MEKARI",
+  "description": "A real-time technical peer-support platform for students and professionals in Ethiopia, featuring AI assistance, expert matching, and multilingual support.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "common": {
+    "login": "ግባ",
+    "signup": "ተመዝገብ",
+    "logout": "ውጣ",
+    "cancel": "ሰርዝ",
+    "save": "አስቀምጥ",
+    "delete": "አጥፋ",
+    "loading": "በመጫን ላይ...",
+    "search": "የተፈቱ ጉዳዮችን ፈልግ..."
+  },
+  "nav": {
+    "home": "መነሻ",
+    "dashboard": "ዳሽቦርድ",
+    "leaderboard": "ደረጃ ሰንጠረዥ",
+    "notifications": "ማሳወቂያዎች",
+    "profile": "መገለጫ"
+  },
+  "status": {
+    "available": "አለሁ",
+    "busy": "ተጠምጃለሁ",
+    "dnd": "አትረብሹኝ",
+    "offline": "የለሁም"
+  },
+  "features": {
+    "postQuery": "ጥያቄ አቅርብ",
+    "startLive": "የቀጥታ ስብሰባ ጀምር",
+    "markSolved": "እንደተፈታ ምልክት አድርግ",
+    "expertMatch": "ባለሙያ ፈልግ",
+    "aiHelp": "መካሪ AIን ጠይቅ"
+  },
+  "gamification": {
+    "points": "ነጥቦች",
+    "badges": "ባጆች",
+    "rank": "ደረጃ",
+    "reputation": "ዝና"
+  },
+  "chat": {
+    "placeholder": "መልዕክት ይጻፉ...",
+    "send": "ላክ",
+    "codeSnippet": "ኮድ አያይዝ",
+    "read": "ተነቧል"
+  }
+}

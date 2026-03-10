@@ -1,0 +1,44 @@
+{
+  "common": {
+    "login": "Login",
+    "signup": "Sign Up",
+    "logout": "Logout",
+    "cancel": "Cancel",
+    "save": "Save",
+    "delete": "Delete",
+    "loading": "Loading...",
+    "search": "Search solved issues..."
+  },
+  "nav": {
+    "home": "Home",
+    "dashboard": "Dashboard",
+    "leaderboard": "Leaderboard",
+    "notifications": "Notifications",
+    "profile": "Profile"
+  },
+  "status": {
+    "available": "Available",
+    "busy": "Busy",
+    "dnd": "Do Not Disturb",
+    "offline": "Offline"
+  },
+  "features": {
+    "postQuery": "Post a Query",
+    "startLive": "Start Live Session",
+    "markSolved": "Mark as Solved",
+    "expertMatch": "Find an Expert",
+    "aiHelp": "Ask MEKARI AI"
+  },
+  "gamification": {
+    "points": "Points",
+    "badges": "Badges",
+    "rank": "Rank",
+    "reputation": "Reputation"
+  },
+  "chat": {
+    "placeholder": "Type a message...",
+    "send": "Send",
+    "codeSnippet": "Attach Code",
+    "read": "Read"
+  }
+}
